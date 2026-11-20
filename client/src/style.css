@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  color: #16211c;
+  background: #f8faf7;
+  font-synthesis: none;
+  --md-primary: #386a3f;
+  --md-on-primary: #ffffff;
+  --md-primary-container: #bcecc0;
+  --md-on-primary-container: #00210a;
+  --md-surface: #f8faf7;
+  --md-surface-container: #edf2ec;
+  --md-outline: #727970;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; background: var(--md-surface); }
+button, input, select { font: inherit; }
+button { cursor: pointer; transition: background-color .18s ease, border-color .18s ease, box-shadow .18s ease, transform .18s ease; }
+button:active { transform: scale(.98); }
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid rgba(56, 106, 63, .25); outline-offset: 2px; }
+input, select, textarea { color: #263129; }
+::selection { color: var(--md-on-primary-container); background: var(--md-primary-container); }
+.grid-paper { background: radial-gradient(circle at 10% 0%, rgba(188,236,192,.28), transparent 28%), linear-gradient(180deg, #f8faf7 0%, #f4f8f3 100%); }
+.mono { font-family: 'DM Mono', monospace; }
+@keyframes snackbar-progress { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #ccd8d0; border-radius: 8px; }

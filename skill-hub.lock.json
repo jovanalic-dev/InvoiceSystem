@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "skills": {
+    "material-design-3-ui": {
+      "source": {
+        "type": "github",
+        "owner": "skydashnet",
+        "repo": "material-design-3-ui-skill",
+        "path": ""
+      },
+      "hash": "d09d07957085db39",
+      "targets": {
+        "claude": "d09d07957085db39"
+      },
+      "appliedAt": "2026-11-19T15:40:57.813Z"
+    }
+  }
+}
